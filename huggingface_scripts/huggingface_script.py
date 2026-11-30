@@ -87,6 +87,7 @@ model_size_map = {
     "mistralai/mistral-large-2411": "large",
     "mistralai/mistral-medium-2508": "large",
     "mistralai/mistral-small-2501": "small",
+    "mistralai/mistral-small-2603": "large",
     "mistralai/ministral-8b": "small",
     "mistralai/ministral-14b": "small",
     "mistralai/ministral-3b": "small",
@@ -137,9 +138,11 @@ model_size_map = {
     "qwen/qwen3-next-80b-a3b-thinking": "large",
     "qwen/qwen3.5-plus": "large",
     "qwen/qwen3.5-flash": "large",
+    "qwen/qwen3.8-flash": "large",
     "qwen/qwen3.5-35b-a3b": "large",
     "qwen/qwen3.5-122b-a10b": "large",
     "qwen/qwen3.5-27b": "small",
+    "qwen/qwen3.6-27b": "small",
     "snowflake/snowflake-arctic-instruct": "large",
     "vectara/mockingbird-2.0": "small",
     "xai-org/grok-3": "large",
@@ -228,6 +231,7 @@ accessibility_map = {
     "mistralai/mistral-large-2411": "open",
     "mistralai/mistral-medium-2508": "commercial",
     "mistralai/mistral-small-2501": "open",
+    "mistralai/mistral-small-2603": "open",
     "mistralai/ministral-8b": "open",
     "mistralai/ministral-14b": "open",
     "mistralai/ministral-3b": "open",
@@ -278,9 +282,11 @@ accessibility_map = {
     "qwen/qwen3-235b-a22b": "open",
     "qwen/qwen3.5-plus": "open",
     "qwen/qwen3.5-flash": "commercial", #? In particular, Qwen3.5-Flash is the hosted version corresponding to Qwen3.5-35B-A3B with more production features, e.g., 1M context length by default and official built-in tools. (https://huggingface.co/Qwen/Qwen3.5-35B-A3B)
+    "qwen/qwen3.8-flash": "commercial",  # hosted model built on open-weights Qwen3.8-Flash-Next (preview), same pattern as qwen3.5-flash
     "qwen/qwen3.5-35b-a3b": "open",
     "qwen/qwen3.5-122b-a10b": "open",
     "qwen/qwen3.5-27b": "open",
+    "qwen/qwen3.6-27b": "open",
     "snowflake/snowflake-arctic-instruct": "open",
     "vectara/mockingbird-2.0": "commercial",
     "xai-org/grok-3": "commercial",
@@ -390,6 +396,12 @@ for root, dirs, files in os.walk(input_base):
     avg_word_count_total = stats.get("avg_word_count", 0.0)
 
     combined_name = f"{company}/{model_name}"
+    # Prefer a dated key (e.g. "mistralai/mistral-small-2603") so versions of the same
+    # model can be annotated differently; fall back to the undated key.
+    map_date_code = stats.get("date_code") or ""
+    dated_name = f"{combined_name}-{map_date_code}" if map_date_code else combined_name
+    if dated_name in model_size_map or dated_name in accessibility_map:
+        combined_name = dated_name
 
     # Lookup size
     if combined_name in model_size_map:
