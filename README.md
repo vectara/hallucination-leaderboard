@@ -20,7 +20,7 @@ If you are interested in previous versions os this leaderboard:
 </table>
 
 <!-- LEADERBOARD_START -->
-Last updated on November 24, 2026
+Last updated on November 30, 2026
 
 ![Plot: hallucination rates of various LLMs](./img/top25_hallucination_rates_2026-11-24.png)
 
@@ -83,12 +83,14 @@ Last updated on November 24, 2026
 |zai-org/GLM-4.7-flash|9.3 %|90.7 %|91.6 %|71.8|
 |CohereLabs/c4ai-aya-expanse-8b|9.5 %|90.5 %|77.5 %|88.2|
 |zai-org/GLM-4.6|9.5 %|90.5 %|94.5 %|77.2|
+|mistralai/mistral-small-2603|9.5 %|90.5 %|85.8 %|81.7|
 |nvidia/Nemotron-3-Nano-30B-A3B|9.6 %|90.4 %|99.6 %|104.2|
 |openai/gpt-4o-2024-08-06|9.6 %|90.4 %|93.8 %|86.6|
 |ai21labs/jamba-large-1.7-2025-07|9.7 %|90.3 %|98.9 %|124.8|
 |zai-org/GLM-5.2|9.7 %|90.3 %|99.7 %|92.6|
 |anthropic/claude-haiku-4-5-20251001|9.8 %|90.2 %|99.5 %|115.1|
 |anthropic/claude-opus-5-5|9.9 %|90.1 %|99.7 %|192.1|
+|qwen/qwen3.6-27b|9.9 %|90.1 %|99.8 %|108.4|
 |zai-org/glm-5|10.1 %|89.9 %|99.7 %|74.4|
 |anthropic/claude-sonnet-4-20250514|10.3 %|89.7 %|98.6 %|145.8|
 |google/gemini-3.1-pro-preview|10.4 %|89.6 %|99.4 %|107.7|
@@ -121,6 +123,7 @@ Last updated on November 24, 2026
 |openai/gpt-5.6-sol|12.4 %|87.6 %|99.1 %|131.1|
 |MiniMaxAI/minimax-m2p7|12.9 %|87.1 %|99.4 %|131.9|
 |openai/gpt-5-mini-2025-08-07|12.9 %|87.1 %|99.9 %|169.7|
+|qwen/qwen3.8-flash|13.3 %|86.7 %|99.9 %|178.3|
 |google/gemini-3-flash-preview|13.5 %|86.5 %|99.8 %|90.2|
 |google/gemini-3-pro-preview|13.6 %|86.4 %|99.4 %|101.9|
 |moonshotai/Kimi-K2-Instruct|13.9 %|86.1 %|97.0 %|114.3|
