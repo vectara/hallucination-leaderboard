@@ -528,6 +528,14 @@
     "avg_word_count": 98.8
   },
   {
+    "model_name": "mistralai/mistral-small-2603",
+    "date_code": "2603",
+    "hallucination_rate": 9.5,
+    "confidence_interval": -1,
+    "answer_rate": 85.8,
+    "avg_word_count": 81.7
+  },
+  {
     "model_name": "moonshotai/Kimi-K2-Instruct",
     "date_code": "",
     "hallucination_rate": 13.9,
@@ -830,6 +838,22 @@
     "confidence_interval": -1,
     "answer_rate": 99.8,
     "avg_word_count": 92.1
+  },
+  {
+    "model_name": "qwen/qwen3.6-27b",
+    "date_code": "",
+    "hallucination_rate": 9.9,
+    "confidence_interval": -1,
+    "answer_rate": 99.8,
+    "avg_word_count": 108.4
+  },
+  {
+    "model_name": "qwen/qwen3.8-flash",
+    "date_code": "",
+    "hallucination_rate": 13.3,
+    "confidence_interval": -1,
+    "answer_rate": 99.9,
+    "avg_word_count": 178.3
   },
   {
     "model_name": "snowflake/snowflake-arctic-instruct",

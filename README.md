@@ -20,9 +20,9 @@ If you are interested in previous versions os this leaderboard:
 </table>
 
 <!-- LEADERBOARD_START -->
-Last updated on November 24, 2026
+Last updated on November 30, 2026
 
-![Plot: hallucination rates of various LLMs](./img/top25_hallucination_rates_2026-11-24.png)
+![Plot: hallucination rates of various LLMs](./img/top25_hallucination_rates_2026-11-30.png)
 
 |Model|Hallucination Rate|Factual Consistency Rate|Answer Rate|Average Summary Length (Words)|
 |----|----:|----:|----:|----:|
@@ -76,33 +76,35 @@ Last updated on November 24, 2026
 |openai/gpt-6-astra|8.7 %|91.3 %|100.0 %|148.5|
 |MiniMaxAI/minimax-m2p5|9.1 %|90.9 %|98.2 %|137.2|
 |CohereLabs/command-a-03-2025|9.3 %|90.7 %|97.6 %|101.7|
-|zai-org/glm-4p7-flash|9.3 %|90.7 %|91.6 %|71.8|
-|qwen/qwen3-235b-a22b|9.3 %|90.7 %|94.9 %|105.6|
-|openai/gpt-5.5|9.3 %|90.7 %|100.0 %|129.6|
-|qwen/qwen3-next-80b-a3b-thinking|9.3 %|90.7 %|94.4 %|70.9|
 |zai-org/GLM-4.5-AIR-FP8|9.3 %|90.7 %|98.1 %|70.6|
+|zai-org/glm-4p7-flash|9.3 %|90.7 %|91.6 %|71.8|
+|openai/gpt-5.5|9.3 %|90.7 %|100.0 %|129.6|
+|qwen/qwen3-235b-a22b|9.3 %|90.7 %|94.9 %|105.6|
+|qwen/qwen3-next-80b-a3b-thinking|9.3 %|90.7 %|94.4 %|70.9|
 |CohereLabs/c4ai-aya-expanse-8b|9.5 %|90.5 %|77.5 %|88.2|
+|mistralai/mistral-small-2603|9.5 %|90.5 %|85.8 %|81.7|
 |zai-org/GLM-4.6|9.5 %|90.5 %|94.5 %|77.2|
-|openai/gpt-4o-2024-08-06|9.6 %|90.4 %|93.8 %|86.6|
 |nvidia/Nemotron-3-Nano-30B-A3B|9.6 %|90.4 %|99.6 %|104.2|
-|ai21labs/jamba-large-1.7-2025-07|9.7 %|90.3 %|98.9 %|124.8|
+|openai/gpt-4o-2024-08-06|9.6 %|90.4 %|93.8 %|86.6|
 |zai-org/GLM-5.2|9.7 %|90.3 %|99.7 %|92.6|
+|ai21labs/jamba-large-1.7-2025-07|9.7 %|90.3 %|98.9 %|124.8|
 |anthropic/claude-haiku-4-5-20251001|9.8 %|90.2 %|99.5 %|115.1|
 |anthropic/claude-opus-5-5|9.9 %|90.1 %|99.7 %|192.1|
+|qwen/qwen3.6-27b|9.9 %|90.1 %|99.8 %|108.4|
 |zai-org/glm-5|10.1 %|89.9 %|99.7 %|74.4|
 |anthropic/claude-sonnet-4-20250514|10.3 %|89.7 %|98.6 %|145.8|
 |google/gemini-3.1-pro-preview|10.4 %|89.6 %|99.4 %|107.7|
-|qwen/qwen3.5-35b-a3b|10.5 %|89.5 %|99.8 %|94.9|
 |qwen/qwen3.5-flash-2026-02-23|10.5 %|89.5 %|99.8 %|95.0|
+|qwen/qwen3.5-35b-a3b|10.5 %|89.5 %|99.8 %|94.9|
 |openai/gpt-5-nano-2025-08-07|10.5 %|89.5 %|100.0 %|105.7|
 |ibm-granite/granite-3.3-8b-instruct|10.6 %|89.4 %|100.0 %|131.4|
 |anthropic/claude-sonnet-4-6|10.6 %|89.4 %|99.9 %|114.7|
 |qwen/qwen3.5-plus-2026-02-15|10.7 %|89.3 %|99.8 %|92.1|
-|openai/gpt-5.2-high-2025-12-11|10.8 %|89.2 %|100.0 %|186.3|
 |moonshotai/kimi-k2.6|10.8 %|89.2 %|99.7 %|116.7|
-|openai/gpt-5.1-low-2025-11-13|10.9 %|89.1 %|100.0 %|165.5|
-|anthropic/claude-opus-4-5-20251101|10.9 %|89.1 %|98.7 %|114.5|
+|openai/gpt-5.2-high-2025-12-11|10.8 %|89.2 %|100.0 %|186.3|
 |CohereLabs/c4ai-aya-expanse-32b|10.9 %|89.1 %|99.8 %|112.7|
+|anthropic/claude-opus-4-5-20251101|10.9 %|89.1 %|98.7 %|114.5|
+|openai/gpt-5.1-low-2025-11-13|10.9 %|89.1 %|100.0 %|165.5|
 |MiniMaxAI/minimax-m3.1-flash|11.0 %|89.0 %|100.0 %|167.6|
 |MiniMaxAI/minimax-m3|11.2 %|88.8 %|100.0 %|171.0|
 |qwen/qwen3.5-122b-a10b|11.2 %|88.8 %|99.8 %|86.4|
@@ -110,17 +112,18 @@ Last updated on November 24, 2026
 |zai-org/glm-4p7|11.7 %|88.3 %|99.8 %|70.6|
 |MiniMaxAI/minimax-m2p1|11.8 %|88.2 %|98.5 %|106.9|
 |anthropic/claude-opus-4-1-20250805|11.8 %|88.2 %|92.4 %|129.1|
-|anthropic/claude-sonnet-4-5-20250929|12.0 %|88.0 %|95.6 %|127.8|
-|anthropic/claude-opus-4-7|12.0 %|88.0 %|98.0 %|149.1|
 |anthropic/claude-opus-4-20250514|12.0 %|88.0 %|91.0 %|123.2|
-|qwen/qwen3.5-27b|12.1 %|87.9 %|99.8 %|94.4|
+|anthropic/claude-opus-4-7|12.0 %|88.0 %|98.0 %|149.1|
+|anthropic/claude-sonnet-4-5-20250929|12.0 %|88.0 %|95.6 %|127.8|
 |openai/gpt-5.1-high-2025-11-13|12.1 %|87.9 %|100.0 %|254.4|
+|qwen/qwen3.5-27b|12.1 %|87.9 %|99.8 %|94.4|
 |google/gemini-4-argon|12.1 %|87.9 %|99.1 %|178.2|
 |anthropic/claude-opus-4-6|12.2 %|87.8 %|99.8 %|137.6|
 |inceptionlabs/mercury-2|12.3 %|87.7 %|100.0 %|149.1|
 |openai/gpt-5.6-sol|12.4 %|87.6 %|99.1 %|131.1|
 |MiniMaxAI/minimax-m2p7|12.9 %|87.1 %|99.4 %|131.9|
 |openai/gpt-5-mini-2025-08-07|12.9 %|87.1 %|99.9 %|169.7|
+|qwen/qwen3.8-flash|13.3 %|86.7 %|99.9 %|178.3|
 |google/gemini-3-flash-preview|13.5 %|86.5 %|99.8 %|90.2|
 |google/gemini-3-pro-preview|13.6 %|86.4 %|99.4 %|101.9|
 |moonshotai/Kimi-K2-Instruct|13.9 %|86.1 %|97.0 %|114.3|
