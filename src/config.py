@@ -5,6 +5,7 @@ import os
 from . data_model import EvalConfig, BasicLLMConfig
 from . LLMs import (
   _01AIConfig,
+  AbacusAIConfig,
   AnthropicConfig,
   AntGroupMIConfig,
   ArceeAIConfig,
@@ -85,6 +86,11 @@ Here is the passage:
           }
         ),
       "per_LLM_configs": [
+        # abacusai Faithful models (issues #201-#204), their endpoint, their defaults
+        # AbacusAIConfig(**{"model_name": "Llama-3.3-70B-Instruct-Faithful", "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "gemma-4-12B-it-faithful", "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "gemma-4-31B-it-faithful", "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "Qwen4-35B-A3B-Faithful", "temperature": 0.0, "api_type": "default"}),
         # HF router smoke batch 2026-11-17
         # QwenConfig(**{"model_name": "qwen3.8-flash", "date_code": "", "temperature": 0.0, "enable_thinking": True, "api_type": "deepinfra"}),
         # MistralAIConfig(**{"model_name": "mistral-small", "date_code": "2603", "temperature": 0.0, "api_type": "default"}),

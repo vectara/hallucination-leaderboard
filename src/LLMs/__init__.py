@@ -32,6 +32,7 @@ from typing import Dict, Any
 from . AbstractLLM import AbstractLLM
 
 from . _01ai import _01AILLM, _01AIConfig, _01AISummary
+from . abacusai import AbacusAILLM, AbacusAIConfig, AbacusAISummary
 from . ai21labs import AI21LabsLLM, AI21LabsConfig, AI21LabsSummary
 from . allenai import AllenAILLM, AllenAIConfig, AllenAISummary
 from . amazon import AmazonLLM, AmazonConfig, AmazonSummary
@@ -91,6 +92,11 @@ MODEL_REGISTRY: Dict[str, Dict[str, type]] = {
         "LLM_class": AntGroupMILLM,
         "config_class": AntGroupMIConfig,
         "summary_class": AntGroupMISummary
+    },
+    "abacusai": {
+        "LLM_class": AbacusAILLM,
+        "config_class": AbacusAIConfig,
+        "summary_class": AbacusAISummary,
     },
     "ai21labs": {
         "LLM_class": AI21LabsLLM,
