@@ -372,6 +372,11 @@ Here is the passage:
         # XAIConfig(**{"model_name": "grok-4", "temperature": 0.0, "date_code": "0709", "min_throttle_time": 4.0}), # failed need money
 
         # Not assigned yet
+        # abacusai Faithful (issues #201-#204): their endpoint, their defaults; within their 600 req/min, 64 concurrent.
+        # AbacusAIConfig(**{"model_name": "Llama-3.3-70B-Instruct-Faithful", "threads": 16, "min_throttle_time": 2.0, "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "gemma-4-12B-it-faithful", "threads": 16, "min_throttle_time": 2.0, "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "gemma-4-31B-it-faithful", "threads": 16, "min_throttle_time": 2.0, "temperature": 0.0, "api_type": "default"}),
+        # AbacusAIConfig(**{"model_name": "Qwen4-35B-A3B-Faithful", "threads": 16, "min_throttle_time": 2.0, "temperature": 0.0, "api_type": "default"}),
         # FAILED in 2026-11-24 live run: HF router dropped deepinfra mid-run. Re-run via DeepInfra direct (pending).
         # QwenConfig(**{"model_name": "qwen3.6-35b-a3b", "threads": 16, "min_throttle_time": 64.0, "temperature": 0.0, "enable_thinking": True, "api_type": "huggingface"}),
         # QwenConfig(**{"model_name": "qwen3-vl-235b-a22b-instruct", "threads": 8, "min_throttle_time": 32.0, "temperature": 0.0, "enable_thinking": True, "api_type": "huggingface"}),
